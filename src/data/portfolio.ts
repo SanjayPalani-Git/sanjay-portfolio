@@ -88,9 +88,9 @@ export const portfolioData = {
     emailHref: 'mailto:sanjaypalanimuthukkalai@gmail.com',
     linkedinDisplay: 'linkedin.com/in/sanjay-palani-162674332',
     linkedinHref: 'https://linkedin.com/in/sanjay-palani-162674332',
-    photoSrc: '/sanjay-photo.jpg',
+    photoSrc: `${import.meta.env.BASE_URL}sanjay-photo.jpg`,
     photoAlt: 'Portrait of Sanjay P, AI Engineer',
-    resumePdfHref: '/Sanjay_P_Resume.pdf',
+    resumePdfHref: `${import.meta.env.BASE_URL}Sanjay_P_Resume.pdf`,
     resumeFilename: 'Sanjay_P_Resume.pdf',
     heroTagline:
       'Final-year B.E. Computer Science Engineering student (2027) building AI-enabled applications, Retrieval-Augmented Generation (RAG) systems, and validated backend pipelines.',
